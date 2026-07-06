@@ -1,0 +1,20 @@
+2026-07-06 15:29:59 | INFO     | trading_bot | Placing MARKET BUY order: 0.01 BTCUSDT @ MARKET
+2026-07-06 15:29:59 | DEBUG    | trading_bot | REQUEST POST /fapi/v1/order | params={'symbol': 'BTCUSDT', 'side': 'BUY', 'quantity': 0.01, 'type': 'MARKET', 'timestamp': 1783331999555, 'recvWindow': 5000}
+2026-07-06 15:30:00 | DEBUG    | trading_bot | RESPONSE POST /fapi/v1/order | status=401 body={"code":-2014,"msg":"API-key format invalid."}
+2026-07-06 15:30:00 | ERROR    | trading_bot | API error on POST /fapi/v1/order -> HTTP 401 code=-2014 msg=API-key format invalid.
+2026-07-06 15:30:00 | ERROR    | trading_bot | Order rejected by Binance: Binance API error -2014 (HTTP 401): API-key format invalid.
+2026-07-06 15:30:09 | INFO     | trading_bot | Placing LIMIT SELL order: 0.01 BTCUSDT @ 65000.0
+2026-07-06 15:30:09 | DEBUG    | trading_bot | REQUEST POST /fapi/v1/order | params={'symbol': 'BTCUSDT', 'side': 'SELL', 'quantity': 0.01, 'type': 'LIMIT', 'price': 65000.0, 'timeInForce': 'GTC', 'timestamp': 1783332009307, 'recvWindow': 5000}
+2026-07-06 15:30:09 | DEBUG    | trading_bot | RESPONSE POST /fapi/v1/order | status=401 body={"code":-2014,"msg":"API-key format invalid."}
+2026-07-06 15:30:09 | ERROR    | trading_bot | API error on POST /fapi/v1/order -> HTTP 401 code=-2014 msg=API-key format invalid.
+2026-07-06 15:30:09 | ERROR    | trading_bot | Order rejected by Binance: Binance API error -2014 (HTTP 401): API-key format invalid.
+2026-07-06 15:30:17 | INFO     | trading_bot | Placing STOP_LIMIT BUY order: 0.01 BTCUSDT @ 64000.0
+2026-07-06 15:30:17 | DEBUG    | trading_bot | REQUEST POST /fapi/v1/order | params={'symbol': 'BTCUSDT', 'side': 'BUY', 'quantity': 0.01, 'type': 'STOP', 'price': 64000.0, 'stopPrice': 64100.0, 'timeInForce': 'GTC', 'timestamp': 1783332017502, 'recvWindow': 5000}
+2026-07-06 15:30:17 | DEBUG    | trading_bot | RESPONSE POST /fapi/v1/order | status=401 body={"code":-2014,"msg":"API-key format invalid."}
+2026-07-06 15:30:17 | ERROR    | trading_bot | API error on POST /fapi/v1/order -> HTTP 401 code=-2014 msg=API-key format invalid.
+2026-07-06 15:30:17 | ERROR    | trading_bot | Order rejected by Binance: Binance API error -2014 (HTTP 401): API-key format invalid.
+2026-07-06 15:33:03 | INFO     | trading_bot | Placing MARKET BUY order: 0.01 BTCUSDT @ MARKET
+2026-07-06 15:33:03 | DEBUG    | trading_bot | REQUEST POST /fapi/v1/order | params={'symbol': 'BTCUSDT', 'side': 'BUY', 'quantity': 0.01, 'type': 'MARKET', 'timestamp': 1783332183403, 'recvWindow': 5000}
+2026-07-06 15:33:03 | DEBUG    | trading_bot | RESPONSE POST /fapi/v1/order | status=401 body={"code":-2014,"msg":"API-key format invalid."}
+2026-07-06 15:33:03 | ERROR    | trading_bot | API error on POST /fapi/v1/order -> HTTP 401 code=-2014 msg=API-key format invalid.
+2026-07-06 15:33:03 | ERROR    | trading_bot | Order rejected by Binance: Binance API error -2014 (HTTP 401): API-key format invalid.

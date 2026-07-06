@@ -1,0 +1,8 @@
+2026-07-06 09:53:28 | INFO     | trading_bot | Placing MARKET BUY order: 0.01 BTCUSDT @ MARKET
+2026-07-06 09:53:28 | DEBUG    | trading_bot | REQUEST POST /fapi/v1/order | params={'symbol': 'BTCUSDT', 'side': 'BUY', 'quantity': 0.01, 'type': 'MARKET', 'timestamp': 1783331608587, 'recvWindow': 5000}
+2026-07-06 09:53:28 | DEBUG    | trading_bot | RESPONSE POST /fapi/v1/order | status=200 body={"orderId": 1001, "symbol": "BTCUSDT", "status": "FILLED", "clientOrderId": "mock-1001", "price": "0", "avgPrice": "65123.40", "origQty": "0.01", "executedQty": "0.01", "side": "BUY", "type": "MARKET", "updateTime": 1783331608589}
+2026-07-06 09:53:28 | INFO     | trading_bot | Order accepted: orderId=1001 status=FILLED executedQty=0.01
+2026-07-06 09:53:28 | INFO     | trading_bot | Placing LIMIT SELL order: 0.01 BTCUSDT @ 65000.0
+2026-07-06 09:53:28 | DEBUG    | trading_bot | REQUEST POST /fapi/v1/order | params={'symbol': 'BTCUSDT', 'side': 'SELL', 'quantity': 0.01, 'type': 'LIMIT', 'price': 65000.0, 'timeInForce': 'GTC', 'timestamp': 1783331608750, 'recvWindow': 5000}
+2026-07-06 09:53:28 | DEBUG    | trading_bot | RESPONSE POST /fapi/v1/order | status=200 body={"orderId": 1002, "symbol": "BTCUSDT", "status": "NEW", "clientOrderId": "mock-1002", "price": "65000.0", "avgPrice": "0", "origQty": "0.01", "executedQty": "0", "side": "SELL", "type": "LIMIT", "updateTime": 1783331608753}
+2026-07-06 09:53:28 | INFO     | trading_bot | Order accepted: orderId=1002 status=NEW executedQty=0
